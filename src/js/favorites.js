@@ -1,4 +1,4 @@
-import { showMemes } from "./ui";
+import { removeFavorites } from "./favorites-utils.js";
 
 const container = document.getElementById("fav-container");
 const favoriteMemes = JSON.parse(localStorage.getItem("favoriteMemes")) || [];
