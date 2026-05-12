@@ -1,3 +1,4 @@
+// hämtar api
 const API_KEY = "UO7oFEo86VQDwAvjQaDgNdbil3rE6Fze";
 
 export async function getMemes() {

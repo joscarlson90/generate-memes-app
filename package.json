@@ -1,0 +1,31 @@
+{
+  "name": "generate-memes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "vite": "^8.0.12",
+    "vitest": "^4.1.6"
+  },
+  "scripts": {
+    "test": "vitest",
+    "dev": "vite",
+    "test:e2e": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joscarlson90/generate-memes.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/joscarlson90/generate-memes/issues"
+  },
+  "homepage": "https://github.com/joscarlson90/generate-memes#readme"
+}

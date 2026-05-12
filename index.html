@@ -2,19 +2,34 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Meme Generator</title>
-
     <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ribeye+Marrow&family=Sometype+Mono:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
 
   <body>
-    <h1>Save your favorites</h1>
+    <main class="app">
+      <div>
+        <div class="header">
+          <h1>YOUR DAILY MEME DOSE</h1>
+          <a id="favorite-page-btn" href="favorites.html" class="hidden"
+            >Take me to meme-heaven →</a
+          >
+        </div>
+        <h2 class="sub-heading">
+          Click the button and let the internet decide your mood
+        </h2>
+      </div>
 
-    <button id="generate-button">Start Generate</button>
-    <div id="container"></div>
+      <button id="generate-button">Start Generate</button>
+      <div id="container"></div>
+
+      <button id="save-meme-button" style="display: none">Save ♡</button>
+    </main>
 
     <script type="module" src="./src/js/main.js"></script>
   </body>
