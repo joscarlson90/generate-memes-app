@@ -18,8 +18,6 @@ button.addEventListener("click", async () => {
 });
 
 saveButton.addEventListener("click", () => {
-  console.log("Klickade på spara!!");
-
   if (!currentMeme) return;
 
   const favoriteMemes = JSON.parse(localStorage.getItem("favoriteMemes")) || [];
@@ -27,4 +25,9 @@ saveButton.addEventListener("click", () => {
   favoriteMemes.push(currentMeme);
 
   localStorage.setItem("favoriteMemes", JSON.stringify(favoriteMemes));
+
+  saveButton.innerHTML = "Saved ♥";
+  setTimeout(() => {
+    saveButton.innerHTML = "Save ♡";
+  }, 1500);
 });
