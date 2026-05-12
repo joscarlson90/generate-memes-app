@@ -1,7 +1,6 @@
 import { showMemes } from "./ui";
 
 const container = document.getElementById("fav-container");
-
 const favoriteMemes = JSON.parse(localStorage.getItem("favoriteMemes")) || [];
 
 favoriteMemes.forEach((meme, index) => {
@@ -20,7 +19,7 @@ const deleteMemes = document.querySelectorAll(".delete-button");
 deleteMemes.forEach((button) => {
   button.addEventListener("click", () => {
     const index = button.dataset.index;
-    favoriteMemes.splice(index, 1);
+    removeFavorites(favoriteMemes, index);
 
     localStorage.setItem("favoriteMemes", JSON.stringify(favoriteMemes));
     location.reload();
