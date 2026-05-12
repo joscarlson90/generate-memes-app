@@ -1,7 +1,7 @@
 import { describe, test, expect } from "vitest";
 import { addFavorite } from "../src/js/favorites-utils.js";
 
-describe("Add Favorite Test", () => {
+describe("Add Favorite Meme-test", () => {
   test("should save favorite-meme", async () => {
     const myFavorites = [];
 
