@@ -61,7 +61,7 @@ h1 {
 }
 
 .sub-heading {
-  margin: 12px;
+  margin-top: 18px;
   font-weight: normal;
   text-align: center;
 }
@@ -74,7 +74,7 @@ h1 {
   color: white;
   border: none;
   font-size: 1rem;
-  padding: 12px 26px;
+  padding: 12px 34px;
   border-radius: 6px;
   cursor: pointer;
 }
@@ -101,6 +101,7 @@ h1 {
 #save-meme-button:hover {
   padding: 16px;
 }
+
 .hidden {
   display: none;
 }
@@ -123,17 +124,11 @@ h1 {
 }
 
 .add-more-btn {
-  display: block;
-  margin: 24px auto;
-  font-family: monospace;
-  background: black;
-  color: white;
-  border: none;
-  font-size: 14px;
-  padding: 12px;
-  border-radius: 6px;
-  cursor: pointer;
+  color: black;
   text-decoration: none;
+  padding: 6px;
+  position: absolute;
+  right: 30px;
 }
 
 #favorite-page-btn {
@@ -142,4 +137,17 @@ h1 {
   padding: 6px;
   position: absolute;
   right: 30px;
+}
+
+.delete-button {
+  display: block;
+  margin: 8px auto;
+  font-family: monospace;
+  background: pink;
+  color: black;
+  border: none;
+  font-size: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
 }
