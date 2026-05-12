@@ -1,5 +1,3 @@
-// vitest
-// rest-api funkar?
 import { describe, test, expect } from "vitest";
 import { getMemes } from "../src/js/api.js";
 

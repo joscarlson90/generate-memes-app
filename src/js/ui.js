@@ -1,4 +1,3 @@
-// visar memes
 export function showMemes(meme) {
   const container = document.getElementById("container");
 

@@ -1,4 +1,3 @@
-// kopplar ihop allt
 import { getMemes } from "./api.js";
 import { showMemes } from "./ui.js";
 

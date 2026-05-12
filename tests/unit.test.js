@@ -1,5 +1,3 @@
-// vitest
-// minst två js-funktioner, ex randomindex och favorites?
 import { describe, test, expect } from "vitest";
 import { addFavorite } from "../src/js/favorites-utils.js";
 
