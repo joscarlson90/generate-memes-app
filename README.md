@@ -19,16 +19,9 @@ Du kan:
 ## Tester
 
 ### Unit Tests
-- Random meme
-- Favoriter
 ### DOM Test
-- Renderar memes till sidan
 ### Integration Test
-- Testar hämtning från API-nyckel
-
 ### End-to-End Test
-- 
-
 ---
 
 Josefine Carlson
