@@ -1,6 +1,6 @@
 import { removeFavorites } from "./favorites-utils.js";
 
-const container = document.getElementById("fav-container");
+const container = document.getElementById("favorite-container");
 const favoriteMemes = JSON.parse(localStorage.getItem("favoriteMemes")) || [];
 
 favoriteMemes.forEach((meme, index) => {
@@ -10,12 +10,12 @@ favoriteMemes.forEach((meme, index) => {
     
     <img src="${meme.images.original.url}" class="meme-img" width="400"/>
 
-    <button class="delete-button" data-index="${index}">Not funny anymore ✘</button>
+    <button class="delete-btn" data-index="${index}">Not funny anymore ✘</button>
     </div>
     `;
 });
 
-const deleteMemes = document.querySelectorAll(".delete-button");
+const deleteMemes = document.querySelectorAll(".delete-btn");
 deleteMemes.forEach((button) => {
   button.addEventListener("click", () => {
     const index = button.dataset.index;

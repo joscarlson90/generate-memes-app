@@ -1,8 +1,8 @@
 import { getMemes } from "./api.js";
 import { showMemes } from "./ui.js";
 
-const button = document.getElementById("generate-button");
-const saveButton = document.getElementById("save-meme-button");
+const button = document.getElementById("generate-btn");
+const saveButton = document.getElementById("save-me-btn");
 const favoritePage = document.getElementById("favorite-page-btn");
 let currentMeme = null;
 
