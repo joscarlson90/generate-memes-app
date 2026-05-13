@@ -1,4 +1,4 @@
-import { removeFavorites } from "./favorites-utils.js";
+import { removeFavorite } from "./favorites-utils.js";
 
 const container = document.getElementById("favorite-container");
 const favoriteMemes = JSON.parse(localStorage.getItem("favoriteMemes")) || [];
@@ -19,7 +19,7 @@ const deleteMemes = document.querySelectorAll(".delete-btn");
 deleteMemes.forEach((button) => {
   button.addEventListener("click", () => {
     const index = button.dataset.index;
-    removeFavorites(favoriteMemes, index);
+    removeFavorite(favoriteMemes, index);
 
     localStorage.setItem("favoriteMemes", JSON.stringify(favoriteMemes));
     location.reload();

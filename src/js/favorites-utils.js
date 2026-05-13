@@ -1,4 +1,4 @@
-export function removeFavorites(array, index) {
+export function removeFavorite(array, index) {
   array.splice(index, 1);
   return array;
 }

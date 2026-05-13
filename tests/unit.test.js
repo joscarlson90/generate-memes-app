@@ -1,8 +1,8 @@
 import { describe, test, expect } from "vitest";
-import { addFavorite } from "../src/js/favorites-utils.js";
+import { addFavorite, removeFavorite } from "../src/js/favorites-utils.js";
 
-describe("Add Favorite Meme-test", () => {
-  test("should save favorite-meme", async () => {
+describe("Favorite utility tests", () => {
+  test("should save favorite-meme", () => {
     const myFavorites = [];
 
     const memeTitle = {
@@ -12,5 +12,15 @@ describe("Add Favorite Meme-test", () => {
     const result = addFavorite(memeTitle, myFavorites);
 
     expect(result.length).toBe(1);
+    expect(result[0].title).toBe("Hahaha");
+  });
+
+  test("should remove favorite meme", () => {
+    const myFavorites = [{ title: "Meme 1" }, { title: "Meme 2" }];
+
+    const result = removeFavorite(myFavorites, 0);
+
+    expect(result.length).toBe(1);
+    expect(result[0].title).toBe("Meme 2");
   });
 });
