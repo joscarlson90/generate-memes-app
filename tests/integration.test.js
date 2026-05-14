@@ -1,10 +1,10 @@
 import { describe, test, expect } from "vitest";
 import { getMemes } from "../src/js/api.js";
 
-describe("API-test", () => {
-  test("should get memes from API-key", async () => {
+describe("getMemes", () => {
+  test("should fetch memes from API", async () => {
     const allMemes = await getMemes();
 
-    expect(allMemes.length).toBeGreaterThan(0);
+    expect(allMemes[0]).toHaveProperty("title");
   });
 });
